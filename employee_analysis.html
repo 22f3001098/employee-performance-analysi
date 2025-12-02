@@ -8,15 +8,22 @@
 <h1>Employee Performance Analysis</h1>
 <p>Email: 22f3001098@ds.study.iitm.ac.in</p>
 
+<h2>Marketing Department Frequency Count</h2>
+<p>The number of employees in the Marketing department is: <strong>13</strong></p>
+
 <h2>Python Code Used</h2>
 <pre>
 import pandas as pd
 import matplotlib.pyplot as plt
 
+# Load dataset
 df = pd.read_csv("employees.csv")
+
+# Calculate frequency count
 marketing_count = df[df['department'] == 'Marketing'].shape[0]
 print("Frequency count for Marketing department:", marketing_count)
 
+# Create histogram
 plt.figure(figsize=(10, 6))
 df['department'].value_counts().plot(kind='bar')
 plt.title("Employee Count by Department")

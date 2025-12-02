@@ -1,0 +1,6 @@
+employee_id,department,region,performance_score,years_experience,satisfaction_rating
+EMP001,Operations,Asia Pacific,83.27,8,3
+EMP002,Operations,North America,84.03,11,3.7
+EMP003,R&D,Middle East,70.68,10,3.8
+EMP004,Sales,Africa,60.87,1,4.7
+EMP005,Marketing,Latin America,78.6,8,3.2

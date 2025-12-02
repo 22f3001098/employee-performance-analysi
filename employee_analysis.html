@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Performance Analysis</title>
+</head>
+<body>
+
+<h1>Employee Performance Analysis</h1>
+<p>Email: 22f3001098@ds.study.iitm.ac.in</p>
+
+<h2>Python Code Used</h2>
+<pre>
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.read_csv("employees.csv")
+marketing_count = df[df['department'] == 'Marketing'].shape[0]
+print("Frequency count for Marketing department:", marketing_count)
+
+plt.figure(figsize=(10, 6))
+df['department'].value_counts().plot(kind='bar')
+plt.title("Employee Count by Department")
+plt.xlabel("Department")
+plt.ylabel("Number of Employees")
+plt.tight_layout()
+plt.savefig("department_histogram.png")
+</pre>
+
+<h2>Histogram: Department Distribution</h2>
+<img src="department_histogram.png" width="600">
+
+</body>
+</html>
